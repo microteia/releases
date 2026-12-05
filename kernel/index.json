@@ -1,9 +1,19 @@
 {
   "schema": 1,
   "channels": {
-    "stable": "9.309.0"
+    "stable": "9.310.0"
   },
   "kernel": [
+    {
+      "version": "9.310.0",
+      "kernelVersion": "2.161.0",
+      "minimumCliVersion": "2.1.0",
+      "publishedAt": "2026-12-05T15:37:22.804Z",
+      "bytes": 9586029,
+      "sha256": "77aed64a8af2a1a84fc6bc68a92595ef3b9164f9d62a5232f71648cc007fc079",
+      "tarball": "https://github.com/microteia/releases/releases/download/kernel-9.310.0/microteia-kernel-9.310.0.tgz",
+      "manifest": "https://github.com/microteia/releases/releases/download/kernel-9.310.0/manifest.json"
+    },
     {
       "version": "9.309.0",
       "kernelVersion": "2.160.0",
